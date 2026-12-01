@@ -1,12 +1,11 @@
-Ezan Vakti66 — GitHub Pages dosyaları
+Ezan Vakti66 — GitHub Pages (düz dosya düzeni)
 
-Bu ZIP, https://ezanvakti66.github.io/ için hazırlanmış son statik site çıktısıdır.
+Bu paket https://ezanvakti66.github.io/ için hazırlanmıştır. Dosyalar assets klasörü olmadan doğrudan depo ana dizinine yüklenebilir.
 
-Yükleme adımları:
-1. ZIP'i açın.
-2. ZIP içindeki tüm dosyaları ve assets klasörünü GitHub deposunun ana dizinine yükleyin.
-3. GitHub deposunda Settings > Pages bölümünde main dalı ve /(root) seçin.
-4. Değişiklikleri kaydedip yayınlanmasını bekleyin.
+Telefondan yükleme:
+1. ZIP'i çıkarın.
+2. Çıkan tüm dosyaları GitHub deposunun ana dizinine yükleyin. index.html mevcut dosyanın yerine geçsin.
+3. Tüm değişiklikleri main dalına commit edin.
+4. Actions/Pages dağıtımının tamamlanmasını bekleyin.
 
-404.html, site içi adreslerin GitHub Pages'te açılabilmesi için index.html kopyasıdır.
-GitHub Pages statik barındırmadır; sunucu/API gerektiren yönetici işlevleri burada çalışmayabilir.
+index.html, CSS ve JavaScript dosyalarına depo ana dizininden başvurur. 404.html de site içi yolları destekler.
